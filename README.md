@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/logo.jpg" alt="Muse Kit" width="180">
+  <img src="assets/logo.gif" alt="Muse Kit" width="220">
 </p>
 
 <h1 align="center">Muse Kit</h1>
