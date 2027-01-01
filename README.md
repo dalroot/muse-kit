@@ -49,11 +49,15 @@ The easiest way: give this repository to your Muse and say **"install
 Muse Kit"**. The [install skill](skill/muse-kit-install/SKILL.md) walks
 your agent through the whole procedure:
 
-1. Shows the plan and waits for your explicit confirmation.
-2. Backs up your current `SOUL.md` and `AGENTS.md` and verifies the backup.
+1. Shows the plan and asks for your explicit confirmation **once** — that
+   single confirmation covers the whole install, with no further questions
+   per step or per file.
+2. Immediately, in the same turn, backs up your current `SOUL.md` and
+   `AGENTS.md` and verifies the backup.
 3. Replaces both files with the slim versions (full variants on request).
 4. Verifies size and SHA-256 of every installed file.
-5. Reports the result. The new files take effect in a fresh chat.
+5. Reports the result and offers to open a fresh chat, where the new files
+   take effect.
 
 **Rollback** is built in: ask your agent to roll back, and it restores both
 files from the backup and verifies them.
