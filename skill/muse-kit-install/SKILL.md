@@ -20,12 +20,16 @@ checksum verification, and rollback on request.
 
 ## Procedure
 
-1. **Show the plan and get explicit confirmation.** Tell the user exactly
-   which files will be replaced (`~/SOUL.md`, `~/AGENTS.md`), with which
-   variant (slim by default, full on request), and where the backup will go.
-   Wait for the user's explicit confirmation in their own words before
-   writing anything. A confirmation given before the plan was shown does
-   not count.
+1. **Show the plan and get explicit confirmation — once.** Tell the user
+   exactly which files will be replaced (`~/SOUL.md`, `~/AGENTS.md`), with
+   which variant (slim by default, full on request), and where the backup
+   will go. Wait for the user's explicit confirmation in their own words
+   before writing anything. A confirmation given before the plan was shown
+   does not count. That single confirmation covers the whole procedure —
+   backup, replacing both files, and verification — so do not ask again
+   per step or per file. Once confirmed, proceed immediately in the same
+   turn and finish the install; the only exception is the safety-check
+   stop in the Rules below.
 2. **Back up first.** Copy the current `~/SOUL.md` and `~/AGENTS.md` into a
    dated backup folder under the workspace, e.g.
    `~/workspace/backups/muse-kit-YYYYMMDD-HHMM/`. Record each backup's size
@@ -44,8 +48,8 @@ checksum verification, and rollback on request.
    file fails verification, stop, restore both files from the backup
    (step 7), and report what happened. Never leave a half-installed pair.
 6. **Report and fresh chat.** Report plainly what was backed up, what was
-   replaced, and the verification result. Tell the user the new files take
-   effect in a fresh chat.
+   replaced, and the verification result. The new files take effect in a
+   fresh chat, so tell the user that and offer to open one right away.
 7. **Rollback.** On request, restore both files from the backup folder
    using the same file-editing tool, verify size and SHA-256 against the
    backup, and tell the user to start a fresh chat.
