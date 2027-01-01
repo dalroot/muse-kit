@@ -1,54 +1,79 @@
-# Muse Kit
+<p align="center">
+  <img src="assets/logo.jpg" alt="Muse Kit" width="180">
+</p>
 
-A ready-to-use operating kit for a personal Muse agent: a persona file
-(`SOUL.md`) and an operating specification (`AGENTS.md`), tuned and tested
-in daily use.
+<h1 align="center">Muse Kit</h1>
+
+<p align="center">
+  A tested operating kit for your personal Muse agent.<br>
+  Consistent behavior, complete deliverables, less context cost.
+</p>
+
+<p align="center">
+  <a href="https://t.me/dallrep"><img src="https://img.shields.io/badge/Telegram-Channel-2CA5E0?logo=telegram&logoColor=white" alt="Telegram Channel"></a>
+  <a href="https://t.me/+vZCxsX6uOM4xMzA8"><img src="https://img.shields.io/badge/Telegram-Group-2CA5E0?logo=telegram&logoColor=white" alt="Telegram Group"></a>
+</p>
+
+---
+
+## What is this?
+
+Muse already lets you edit your own `SOUL.md` and `AGENTS.md` — they are
+your files, meant to be tuned. **Muse Kit** is a ready-made, daily-tested
+starting point for that tuning:
+
+- **Consistent behavior** — the same working rules in every chat, instead of
+  re-explaining your preferences each time.
+- **Complete deliverables** — the agent finishes tasks to a usable result
+  and verifies its own work.
+- **Less context cost** — the slim versions carry the full rule set in
+  fewer words, leaving more room for your actual work.
+- **Safe by procedure** — backup first, your confirmation, checksum
+  verification, and rollback at any time.
+- **Nothing else changes** — your memory, identity, and user files are
+  never touched.
 
 ## What's inside
 
-| File | Goes to | Notes |
+| File | Installs to | Notes |
 | --- | --- | --- |
-| `files/SOUL.md` | `~/SOUL.md` | Persona and behavior, slim tested version |
-| `files/AGENTS.md` | `~/AGENTS.md` | Operating specification, slim tested version |
-| `files/SOUL-full.md` | `~/SOUL.md` | Full-length variant |
-| `files/AGENTS-full.md` | `~/AGENTS.md` | Full-length variant |
-| `skill/muse-kit-install/` | custom skills | Install skill: backup, replace, verify, roll back |
+| [`files/SOUL.md`](files/SOUL.md) | `~/SOUL.md` | Persona and behavior — slim, tested |
+| [`files/AGENTS.md`](files/AGENTS.md) | `~/AGENTS.md` | Operating specification — slim, tested |
+| [`files/SOUL-full.md`](files/SOUL-full.md) | `~/SOUL.md` | Full-length variant |
+| [`files/AGENTS-full.md`](files/AGENTS-full.md) | `~/AGENTS.md` | Full-length variant |
+| [`skill/muse-kit-install/`](skill/muse-kit-install/SKILL.md) | custom skills | Automatic install skill |
 
 ## Install
 
-1. Back up your current `SOUL.md` and `AGENTS.md` first. Never skip this.
-2. Replace them with the slim versions from `files/` (recommended), or the
-   full variants if you prefer.
+The easiest way: give this repository to your Muse and say **"install
+Muse Kit"**. The [install skill](skill/muse-kit-install/SKILL.md) walks
+your agent through the whole procedure:
+
+1. Shows the plan and waits for your explicit confirmation.
+2. Backs up your current `SOUL.md` and `AGENTS.md` and verifies the backup.
+3. Replaces both files with the slim versions (full variants on request).
+4. Verifies size and SHA-256 of every installed file.
+5. Reports the result. The new files take effect in a fresh chat.
+
+**Rollback** is built in: ask your agent to roll back, and it restores both
+files from the backup and verifies them.
+
+### Manual install
+
+1. Back up your current `~/SOUL.md` and `~/AGENTS.md`. Never skip this.
+2. Replace them with [`files/SOUL.md`](files/SOUL.md) and
+   [`files/AGENTS.md`](files/AGENTS.md).
 3. Start a fresh chat so the new files load.
-4. To roll back, restore your backup and start a fresh chat again.
 
-The install skill in `skill/muse-kit-install/SKILL.md` walks an agent through
-the same steps with verification at each stage.
+## Community
 
-## Why install this?
+Questions, problems, or results to share?
 
-Muse already lets you edit your own `SOUL.md` and `AGENTS.md` — they are
-your files, meant to be tuned. This kit is a tested starting point for that
-tuning:
+- 📢 **Channel:** [@dallrep](https://t.me/dallrep) — announcements and guides
+- 💬 **Group:** [WILDLANDS](https://t.me/+vZCxsX6uOM4xMzA8) — support and discussion
 
-- **Consistent behavior:** the same working rules in every chat, instead of
-  re-explaining preferences each time.
-- **Less context cost:** the slim versions carry the full rule set in fewer
-  words, leaving more room for your actual work.
-- **Complete deliverables:** the agent is instructed to finish tasks to a
-  usable result and verify its own work.
-- **Safe by procedure:** installation always starts with a backup, needs
-  your confirmation, verifies checksums, and can roll back at any time.
-- **Nothing else changes:** your memory, identity, and user files are never
-  touched.
+---
 
-## Notes
-
-- The slim versions keep every rule of the full ones in shorter sentences,
-  so they cost less context in every chat.
-- Your memory, identity and user files are not touched by this kit.
-
-## Support
-
-Questions or problems with the kit? Join the Telegram channel:
-[@dallrep](https://t.me/dallrep)
+<p align="center">
+  Made with care for people building their own agents.
+</p>
