@@ -47,3 +47,8 @@ tuning:
 - The slim versions keep every rule of the full ones in shorter sentences,
   so they cost less context in every chat.
 - Your memory, identity and user files are not touched by this kit.
+
+## Support
+
+Questions or problems with the kit? Join the Telegram channel:
+[@dallrep](https://t.me/dallrep)
